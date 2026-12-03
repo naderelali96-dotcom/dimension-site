@@ -323,7 +323,9 @@
 </style>
 <script type="text/javascript">
 window.__squireLoaded = null;
-!function(e,t){var i=e.createElement("script"),sa="setAttribute";i.src="https://widget.getsquire.com/widget.js?"+Date.now(),i[sa]("defer",""),i[sa]("type","text/javascript"),i[sa]("brand",t.brand),i[sa]("x-squire-inline-enabled",t.inline||!1),i.onload=function(){window.__squireLoaded=true},i.onerror=function(){window.__squireLoaded=false},e.head.appendChild(i)}(document,{brand:"859b7015-98ee-469c-919a-f0649fec78fa",inline:true});
+/* "shop" opens Dimension's booking page directly. With only "brand", a slow or
+   failed shop lookup lands on Squire's "No other locations" screen. */
+!function(e,t){var i=e.createElement("script"),sa="setAttribute";i.src="https://widget.getsquire.com/widget.js?"+Date.now(),i[sa]("defer",""),i[sa]("type","text/javascript"),i[sa]("brand",t.brand),i[sa]("shop",t.shop),i[sa]("x-squire-inline-enabled",t.inline||!1),i.onload=function(){window.__squireLoaded=true},i.onerror=function(){window.__squireLoaded=false},e.head.appendChild(i)}(document,{brand:"859b7015-98ee-469c-919a-f0649fec78fa",shop:"dimension-barbershop-montreal",inline:true});
 </script>
 </head>
 <body>
